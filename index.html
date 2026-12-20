@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRACEIT | Financial Fraud Investigation Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 8L22 14V22L16 28L8 22V14L16 8Z" fill="currentColor"/>
+                        <circle cx="16" cy="16" r="4" fill="#000"/>
+                    </svg>
+                    <span class="logo-text">TRACEIT</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#dashboard" class="nav-link active" data-section="dashboard"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a></li>
+                    <li class="nav-item"><a href="#network" class="nav-link" data-section="network"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg><span>Transaction Network</span></a></li>
+                    <li class="nav-item"><a href="#fraud-detection" class="nav-link" data-section="fraud-detection"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Fraud Detection</span></a></li>
+                    <li class="nav-item"><a href="#path-investigation" class="nav-link" data-section="path-investigation"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg><span>Path Investigation</span></a></li>
+                    <li class="nav-item"><a href="#communities" class="nav-link" data-section="communities"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><circle cx="15" cy="15" r="7"/><circle cx="15" cy="9" r="7"/><circle cx="9" cy="15" r="7"/></svg><span>Community Analysis</span></a></li>
+                    <li class="nav-item"><a href="#risk-assessment" class="nav-link" data-section="risk-assessment"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/></svg><span>Risk Assessment</span></a></li>
+                    <li class="nav-item"><a href="#reports" class="nav-link" data-section="reports"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><span>Reports</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="version-info">v1.0.0-hackathon</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="main-content">
+            <header class="top-bar">
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+                <div class="page-title" id="page-title">Dashboard</div>
+                <div class="top-bar-actions">
+                    <div class="status-indicator"><span class="status-dot live"></span><span>Demo Mode</span></div>
+                </div>
+            </header>
+
+            <!-- Section: Dashboard -->
+            <section class="content-section active" id="section-dashboard">
+                <div class="section-header"><h1>Investigation Dashboard</h1><p class="section-subtitle">Real-time overview of suspicious transaction networks</p></div>
+
+                <div class="kpi-grid">
+                    <div class="kpi-card"><div class="kpi-icon accounts"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="kpi-content"><span class="kpi-value" id="kpi-accounts">12,847</span><span class="kpi-label">Total Accounts</span></div></div>
+                    <div class="kpi-card"><div class="kpi-icon transactions"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div class="kpi-content"><span class="kpi-value" id="kpi-transactions">247,392</span><span class="kpi-label">Total Transactions</span></div></div>
+                    <div class="kpi-card warning"><div class="kpi-icon suspicious"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/></svg></div><div class="kpi-content"><span class="kpi-value" id="kpi-suspicious-accounts">237</span><span class="kpi-label">Suspicious Accounts</span></div></div>
+                    <div class="kpi-card danger"><div class="kpi-icon flagged"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div><div class="kpi-content"><span class="kpi-value" id="kpi-flagged-transactions">1,842</span><span class="kpi-label">Flagged Transactions</span></div></div>
+                    <div class="kpi-card"><div class="kpi-icon communities"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><circle cx="15" cy="15" r="7"/></svg></div><div class="kpi-content"><span class="kpi-value" id="kpi-communities">14</span><span class="kpi-label">Communities</span></div></div>
+                    <div class="kpi-card danger"><div class="kpi-icon risk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="kpi-content"><span class="kpi-value" id="kpi-network-risk">78%</span><span class="kpi-label">Network Risk</span></div></div>
+                </div>
+
+                <div class="charts-grid">
+                    <div class="chart-card"><div class="chart-header"><h3>Transaction Volume (24h)</h3></div><div class="chart-container"><canvas id="volume-chart"></canvas></div></div>
+                    <div class="chart-card"><div class="chart-header"><h3>Risk Distribution</h3></div><div class="chart-container"><canvas id="risk-chart"></canvas></div></div>
+                    <div class="chart-card wide"><div class="chart-header"><h3>Detection Timeline (7 Days)</h3></div><div class="chart-container"><canvas id="timeline-chart"></canvas></div></div>
+                </div>
+
+                <div class="alerts-card"><div class="card-header"><h3>Recent Alerts</h3></div><div class="alerts-list" id="alerts-list"></div></div>
+            </section>
+
+            <!-- Section: Transaction Network -->
+            <section class="content-section" id="section-network">
+                <div class="section-header"><h1>Transaction Network</h1><p class="section-subtitle">Interactive graph of account relationships and fund flows</p></div>
+                <div class="network-layout">
+                    <div class="network-controls">
+                        <div class="control-group"><label>Layout</label><select id="layout-select"><option value="hierarchical" selected>Hierarchical</option><option value="force">Force Directed</option><option value="circular">Circular</option></select></div>
+                        <div class="control-group"><label>Risk Filter</label><div class="risk-filters"><label class="filter-checkbox"><input type="checkbox" checked data-risk="normal"> Normal</label><label class="filter-checkbox"><input type="checkbox" checked data-risk="verification"> Verification</label><label class="filter-checkbox"><input type="checkbox" checked data-risk="priority"> Priority</label></div></div>
+                        <div class="control-group"><label>Min Amount: <span id="threshold-value">$10,000</span></label><input type="range" id="edge-threshold" min="0" max="100000" value="10000" step="1000"></div>
+                        <div class="control-group"><label>Time Window</label><select id="time-window"><option value="1h">1 Hour</option><option value="24h" selected>24 Hours</option><option value="7d">7 Days</option><option value="30d">30 Days</option></select></div>
+                        <div class="control-group"><button class="btn btn-primary btn-full" id="run-layout">Refresh Layout</button></div>
+                        <div class="control-group info-panel" id="node-info-panel" style="display: none;"><h4>Account Details</h4><div class="info-field"><span class="info-label">Account ID:</span><span class="info-value" id="info-account-id">-</span></div><div class="info-field"><span class="info-label">Risk Level:</span><span class="info-value" id="info-risk-level">-</span></div><div class="info-field"><span class="info-label">Total In:</span><span class="info-value" id="info-total-in">-</span></div><div class="info-field"><span class="info-label">Total Out:</span><span class="info-value" id="info-total-out">-</span></div><div class="info-field"><span class="info-label">Connections:</span><span class="info-value" id="info-connections">-</span></div><div class="info-field"><span class="info-label">Flagged Txns:</span><span class="info-value" id="info-flagged">-</span></div><button class="btn btn-primary btn-full" id="investigate-btn">Investigate Paths</button></div>
+                    </div>
+                    <div class="network-canvas-wrapper"><canvas id="network-canvas"></canvas><div class="canvas-overlay" id="canvas-overlay"><div class="loading-indicator"><div class="spinner"></div><span>Initializing...</span></div></div><div class="network-legend"><div class="legend-item"><span class="legend-color normal"></span>Normal</div><div class="legend-item"><span class="legend-color verification"></span>Verification</div><div class="legend-item"><span class="legend-color priority"></span>Priority</div><div class="legend-item"><span class="legend-color suspicious-edge"></span>Suspicious</div></div></div>
+                </div>
+            </section>
+
+            <!-- Section: Fraud Detection -->
+            <section class="content-section" id="section-fraud-detection">
+                <div class="section-header"><h1>Fraud Detection</h1><p class="section-subtitle">Five detection engines for suspicious financial patterns</p></div>
+                <div class="detection-grid">
+                    <div class="detection-card" id="detection-mule"><div class="detection-header"><div class="detection-icon mule"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h3>Mule Account</h3><p class="detection-desc">Accounts receiving and rapidly forwarding funds</p></div></div><div class="detection-params"><div class="param-row"><label>In/Out Ratio</label><input type="range" id="mule-ratio" min="0.5" max="2" value="0.85" step="0.05"><span id="mule-ratio-val">0.85</span></div><div class="param-row"><label>Time Window (h)</label><input type="range" id="mule-time" min="1" max="72" value="24" step="1"><span id="mule-time-val">24h</span></div><div class="param-row"><label>Min Txns</label><input type="range" id="mule-count" min="3" max="50" value="5" step="1"><span id="mule-count-val">5</span></div></div><div class="detection-actions"><button class="btn btn-primary" id="run-mule">Run Detection</button><button class="btn btn-secondary" id="reset-mule">Reset</button></div><div class="detection-results" id="mule-results" style="display: none;"><div class="result-summary"><span class="result-count">12 detected</span><span class="result-confidence">Avg: 87%</span></div><div class="result-list" id="mule-list"></div><div class="result-explanation"><h4>Why Suspicious</h4><p>Near 1:1 in/out ratios with rapid forwarding suggest coordinated money movement.</p></div></div></div>
+
+                    <div class="detection-card" id="detection-layering"><div class="detection-header"><div class="detection-icon layering"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="8" height="8" rx="2"/><rect x="14" y="2" width="8" height="8" rx="2"/><rect x="2" y="14" width="8" height="8" rx="2"/><rect x="14" y="14" width="8" height="8" rx="2"/></svg></div><div><h3>Layering</h3><p class="detection-desc">Multi-stage transfers through interconnected chains</p></div></div><div class="detection-params"><div class="param-row"><label>Min Chain Length</label><input type="range" id="layer-length" min="3" max="10" value="4" step="1"><span id="layer-length-val">4</span></div><div class="param-row"><label>Max Time Span (h)</label><input type="range" id="layer-time" min="1" max="168" value="48" step="1"><span id="layer-time-val">48h</span></div><div class="param-row"><label>Amount Consistency</label><input type="range" id="layer-amount" min="0.7" max="1" value="0.85" step="0.05"><span id="layer-amount-val">85%</span></div></div><div class="detection-actions"><button class="btn btn-primary" id="run-layering">Run Detection</button><button class="btn btn-secondary" id="reset-layering">Reset</button></div><div class="detection-results" id="layering-results" style="display: none;"><div class="result-summary"><span class="result-count">8 chains</span><span class="result-confidence">Avg: 92%</span></div><div class="result-list" id="layering-list"></div><div class="result-explanation"><h4>Why Suspicious</h4><p>Consistent amounts across rapid sequential hops indicate deliberate obfuscation.</p></div></div></div>
+
+                    <div class="detection-card" id="detection-circular"><div class="detection-header"><div class="detection-icon circular"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12a4 4 0 014-4" stroke-width="3"/></svg></div><div><h3>Circular</h3><p class="detection-desc">Money flows returning to origin through cycles</p></div></div><div class="detection-params"><div class="param-row"><label>Max Cycle Length</label><input type="range" id="circular-length" min="3" max="8" value="5" step="1"><span id="circular-length-val">5</span></div><div class="param-row"><label>Min Return Ratio</label><input type="range" id="circular-ratio" min="0.5" max="1" value="0.9" step="0.05"><span id="circular-ratio-val">90%</span></div><div class="param-row"><label>Time Window (h)</label><input type="range" id="circular-time" min="1" max="168" value="72" step="1"><span id="circular-time-val">72h</span></div></div><div class="detection-actions"><button class="btn btn-primary" id="run-circular">Run Detection</button><button class="btn btn-secondary" id="reset-circular">Reset</button></div><div class="detection-results" id="circular-results" style="display: none;"><div class="result-summary"><span class="result-count">5 cycles</span><span class="result-confidence">Avg: 95%</span></div><div class="result-list" id="circular-list"></div><div class="result-explanation"><h4>Why Suspicious</h4><p>Funds returning to origin with minor variations is a classic laundering technique.</p></div></div></div>
+
+                    <div class="detection-card" id="detection-rapid"><div class="detection-header"><div class="detection-icon rapid"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h3>Rapid Movement</h3><p class="detection-desc">Unusually fast receive-and-forward patterns</p></div></div><div class="detection-params"><div class="param-row"><label>Max Delay (min)</label><input type="range" id="rapid-delay" min="1" max="120" value="15" step="1"><span id="rapid-delay-val">15</span></div><div class="param-row"><label>Min Velocity (/hr)</label><input type="range" id="rapid-velocity" min="5" max="100" value="20" step="1"><span id="rapid-velocity-val">20</span></div><div class="param-row"><label>Burst Threshold</label><input type="range" id="rapid-burst" min="3" max="20" value="5" step="1"><span id="rapid-burst-val">5</span></div></div><div class="detection-actions"><button class="btn btn-primary" id="run-rapid">Run Detection</button><button class="btn btn-secondary" id="reset-rapid">Reset</button></div><div class="detection-results" id="rapid-results" style="display: none;"><div class="result-summary"><span class="result-count">23 flagged</span><span class="result-confidence">Avg: 83%</span></div><div class="result-list" id="rapid-list"></div><div class="result-explanation"><h4>Why Suspicious</h4><p>Sub-minute forwarding in bursts suggests automated scripts or coordinated mules.</p></div></div></div>
+
+                    <div class="detection-card" id="detection-unusual"><div class="detection-header"><div class="detection-icon unusual"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M8 12l4 4 4-4M8 16l4-4 4 4"/></svg></div><div><h3>Unusual Structures</h3><p class="detection-desc">Abnormal connectivity and structural anomalies</p></div></div><div class="detection-params"><div class="param-row"><label>Degree Threshold</label><input type="range" id="unusual-degree" min="10" max="200" value="50" step="5"><span id="unusual-degree-val">50</span></div><div class="param-row"><label>Clique Size</label><input type="range" id="unusual-clique" min="3" max="10" value="5" step="1"><span id="unusual-clique-val">5</span></div><div class="param-row"><label>Anomaly Score</label><input type="range" id="unusual-score" min="0.5" max="1" value="0.75" step="0.05"><span id="unusual-score-val">0.75</span></div></div><div class="detection-actions"><button class="btn btn-primary" id="run-unusual">Run Detection</button><button class="btn btn-secondary" id="reset-unusual">Reset</button></div><div class="detection-results" id="unusual-results" style="display: none;"><div class="result-summary"><span class="result-count">7 anomalies</span><span class="result-confidence">Avg: 79%</span></div><div class="result-list" id="unusual-list"></div><div class="result-explanation"><h4>Why Suspicious</h4><p>Stars, cliques, and bipartite flows rarely occur organically in legitimate banking.</p></div></div></div>
+                </div>
+            </section>
+
+            <!-- Section: Path Investigation -->
+            <section class="content-section" id="section-path-investigation">
+                <div class="section-header"><h1>Path Investigation</h1><p class="section-subtitle">DFS and Backtracking to trace multi-hop fund flows</p></div>
+                <div class="path-layout">
+                    <div class="path-controls">
+                        <div class="control-panel"><h3>Configuration</h3><div class="form-group"><label>Start Account</label><select id="start-account" class="form-select"><option value="">Select...</option></select></div><div class="form-group"><label>Max Depth: <span id="max-depth-val">6</span></label><input type="range" id="max-depth" min="3" max="10" value="6" step="1"></div><div class="form-group"><label>Algorithm</label><select id="algorithm" class="form-select"><option value="dfs">Depth-First Search</option><option value="backtracking">Backtracking (All Paths)</option></select></div><div class="form-group"><label>Direction</label><select id="direction" class="form-select"><option value="forward">Forward</option><option value="backward">Backward</option><option value="both">Both</option></select></div><div class="form-group"><label>Time Constraint</label><select id="time-constraint" class="form-select"><option value="none">None</option><option value="1h">1 Hour</option><option value="24h">24 Hours</option></select></div><button class="btn btn-primary btn-full" id="trace-path">Trace Path</button><button class="btn btn-secondary btn-full" id="clear-path">Clear</button></div>
+                        <div class="path-summary" id="path-summary" style="display: none;"><h4>Results</h4><div class="summary-stats"><div class="stat"><span id="paths-found">0</span> Paths</div><div class="stat"><span id="max-depth-found">0</span> Max Depth</div><div class="stat"><span id="circular-found">0</span> Circular</div><div class="stat"><span id="total-amount-traced">$0</span> Total</div></div></div>
+                    </div>
+                    <div class="path-visualization"><div class="viz-header"><h3>Path Visualization</h3><div class="viz-controls"><button class="btn btn-sm btn-secondary" id="play-animation">Play</button><button class="btn btn-sm btn-secondary" id="pause-animation">Pause</button><button class="btn btn-sm btn-secondary" id="step-animation">Step</button></div></div><div class="path-canvas-wrapper"><canvas id="path-canvas"></canvas><div class="canvas-overlay" id="path-overlay"><div class="placeholder-text">Select account and click Trace Path</div></div></div><div class="path-details" id="path-details" style="display: none;"><h4>Path Details</h4><div class="path-steps" id="path-steps"></div></div></div>
+                </div>
+            </section>
+
+            <!-- Section: Communities -->
+            <section class="content-section" id="section-communities">
+                <div class="section-header"><h1>Community Analysis</h1><p class="section-subtitle">Interconnected suspicious account groups</p></div>
+                <div class="communities-layout">
+                    <div class="communities-panel"><div class="panel-header"><h3>Communities</h3></div><div class="community-list" id="community-list"></div></div>
+                    <div class="community-detail" id="community-detail"><div class="detail-header"><h3>Detail</h3><div class="community-meta" id="community-meta"></div></div><div class="detail-content"><div class="community-viz-wrapper"><canvas id="community-canvas"></canvas><div class="canvas-overlay" id="community-overlay"><div class="placeholder-text">Select a community</div></div></div><div class="community-members"><h4>Members</h4><div class="members-table-wrapper"><table class="members-table"><thead><tr><th>Account</th><th>Risk</th><th>In</th><th>Out</th><th>Volume</th><th>Flags</th></tr></thead><tbody id="members-tbody"></tbody></table></div></div></div></div>
+                </div>
+            </section>
+
+            <!-- Section: Risk Assessment -->
+            <section class="content-section" id="section-risk-assessment">
+                <div class="section-header"><h1>Risk Assessment</h1><p class="section-subtitle">Explainable scoring with propagation</p></div>
+                <div class="risk-layout">
+                    <div class="risk-controls"><div class="control-panel"><h3>Weights</h3><div class="form-group"><label>Isolation Forest <span id="weight-iforest-val">25%</span></label><input type="range" id="weight-iforest" min="0" max="100" value="25" step="5"></div><div class="form-group"><label>Patterns <span id="weight-patterns-val">35%</span></label><input type="range" id="weight-patterns" min="0" max="100" value="35" step="5"></div><div class="form-group"><label>Community <span id="weight-community-val">20%</span></label><input type="range" id="weight-community" min="0" max="100" value="20" step="5"></div><div class="form-group"><label>Path <span id="weight-path-val">20%</span></label><input type="range" id="weight-path" min="0" max="100" value="20" step="5"></div><button class="btn btn-primary btn-full" id="calculate-risk">Calculate</button><button class="btn btn-secondary btn-full" id="propagate-risk">Propagate</button></div><div class="risk-categories"><h4>Categories</h4><div class="category-item normal"><span class="category-color"></span><div><span class="category-name">Normal</span><span class="category-range">0-30</span></div></div><div class="category-item verification"><span class="category-color"></span><div><span class="category-name">Verification</span><span class="category-range">31-65</span></div></div><div class="category-item priority"><span class="category-color"></span><div><span class="category-name">Priority</span><span class="category-range">66-100</span></div></div></div></div>
+                    <div class="risk-table-panel"><div class="table-header"><h3>Account Risk Scores</h3><div class="table-filters"><select id="risk-filter" class="form-select form-select-sm"><option value="all">All</option><option value="priority">Priority</option><option value="verification">Verification</option><option value="normal">Normal</option></select><input type="text" id="risk-search" class="form-input form-input-sm" placeholder="Search..."></div></div><div class="table-wrapper"><table class="risk-table" id="risk-table"><thead><tr><th>Account</th><th>Score</th><th>Category</th><th>IF</th><th>Patterns</th><th>Community</th><th>Path</th><th>Prop.</th><th>Factors</th></tr></thead><tbody id="risk-tbody"></tbody></table></div></div>
+                </div>
+                <div class="risk-explanation" id="risk-explanation" style="display: none;"></div>
+            </section>
+
+            <!-- Section: Reports -->
+            <section class="content-section" id="section-reports">
+                <div class="section-header"><h1>Investigation Report</h1><p class="section-subtitle">Evidence package with hash verification</p></div>
+                <div class="reports-layout">
+                    <div class="report-builder"><div class="builder-header"><h3>Generate</h3></div><div class="builder-content"><div class="form-group"><label>Title</label><input type="text" id="report-title" class="form-input" value="TRACEIT Investigation Report"></div><div class="form-group"><label>Investigator</label><input type="text" id="report-investigator" class="form-input" value="Analyst"></div><button class="btn btn-primary btn-full" id="generate-report">Generate Report</button><button class="btn btn-secondary btn-full" id="download-report" style="display: none;">Download</button></div></div>
+                    <div class="report-preview"><div class="preview-header"><h3>Preview</h3><div class="preview-actions"><button class="btn btn-sm btn-secondary" id="print-report">Print</button><button class="btn btn-sm btn-primary" id="verify-evidence">Verify</button></div></div><div class="preview-content" id="preview-content"><div class="report-placeholder"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><p>Click Generate Report</p></div></div></div>
+                </div>
+                <div class="evidence-section"><h3>Evidence Verification (SHA-256)</h3><div class="evidence-content"><div class="evidence-item"><h4>Report Hash</h4><code id="report-hash">-</code><button class="btn btn-sm btn-secondary" id="copy-hash">Copy</button></div><div class="evidence-item"><h4>Previous Hash</h4><code id="prev-hash">-</code></div><div class="evidence-item"><h4>Audit Trail</h4><div class="audit-trail" id="audit-trail"></div></div><div class="evidence-explanation"><h4>Verification</h4><p>Each report generates a SHA-256 hash linked to the previous record. Any modification breaks the chain, providing tamper-evident integrity.</p></div></div></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="risk-modal"><div class="modal-backdrop"></div><div class="modal-content"><div class="modal-header"><h3>Risk Breakdown</h3><button class="modal-close" id="close-modal">&times;</button></div><div class="modal-body" id="modal-body"></div></div></div>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js?v=6"></script>
+</body>
+</html>
